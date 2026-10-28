@@ -4,7 +4,7 @@ Documento del tablero Kanban utilizado para organizar las tareas y llevar el con
 
 ## Documento
 
-1. [[Tablero Kanban](https://docs.google.com/document/d/1gvgk1fr8_MhOWnC5MtJ5WRFUrZbDnrc2LgYnkICqLl8/edit?tab=t.0)
+1. [Tablero Kanban](https://docs.google.com/document/d/1gvgk1fr8_MhOWnC5MtJ5WRFUrZbDnrc2LgYnkICqLl8/edit?tab=t.0)
 
 ## Columnas del tablero
 
